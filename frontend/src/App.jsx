@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const API_URL = "http://localhost:8080/api/recipes";
+const API_URL = "/api/recipes";
 
 function App() {
   const [recipes, setRecipes] = useState([]);
